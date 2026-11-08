@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1168 968" width="1168" height="968" role="img" aria-labelledby="title desc">
+<title id="title">Четыре экрана пакетной проверки фототехники</title>
+<desc id="desc">Форма заявки, статус поиска и отказ, согласование и оплата, отчёты по отдельным позициям.</desc>
+<style>
+text {font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #172437}
+.title {font-size: 29px; font-weight: 700}
+.panel-title {font-size: 20px; font-weight: 700}
+.strong {font-size: 15px; font-weight: 700}
+.label, .button-text, .light, .route {font-size: 13px; font-weight: 700}
+.muted {font-size: 13px; fill: #48566a}
+.light {fill: white}
+.panel {fill: white; stroke: #9aa8b8; stroke-width: 1.5}
+.field {fill: #f7f9fc; stroke: #a6b3c4}
+.tag {fill: #e3ebf6}
+.primary {fill: #29496c}
+.failure {fill: #fff5ec; stroke: #ae7450}
+.rule {stroke: #d7dfe8}
+</style>
+<rect width="1168" height="968" fill="#eef2f7"/>
+<text class="title" x="24" y="38">Пакетная проверка</text>
+<text class="muted" x="24" y="66">Критический путь представителя магазина или ломбарда</text>
+<text class="route" x="24" y="89">Успех  01 → 02 → 03 → 04     ·     Отказ  01 → 02</text>
+<g transform="translate(24 108)">
+<rect class="panel" x="0" y="0" width="548" height="406" rx="12"/>
+<rect class="tag" x="16" y="14" width="34" height="26" rx="5"/>
+<text class="label" x="24" y="32">01</text>
+<text class="panel-title" x="62" y="33">Новая пакетная заявка</text>
+<text class="muted" x="18" y="62">Один адрес и время для всей партии</text>
+<path d="M 18 76 H 530" class="rule"/>
+<text class="label" x="18" y="96">Компания</text>
+<rect class="field" x="18" y="104" width="512" height="34" rx="7"/>
+<text class="body" x="28" y="126">Магазин «Пример»</text>
+<text class="label" x="18" y="155">Адрес</text>
+<rect class="field" x="18" y="163" width="278" height="34" rx="7"/>
+<text class="body" x="28" y="185">Москва, ул. Примерная, 10</text>
+<text class="label" x="308" y="155">Время визита</text>
+<rect class="field" x="308" y="163" width="222" height="34" rx="7"/>
+<text class="body" x="318" y="185">10 ноября, 14:00 МСК</text>
+<text class="label" x="18" y="217">Техника и объём диагностики</text>
+<rect class="field" x="18" y="226" width="512" height="52" rx="7"/>
+<text class="strong" x="30" y="246">01   Sony A7 III</text>
+<text class="muted" x="30" y="265">Корпус, матрица</text>
+<rect class="field" x="18" y="286" width="512" height="52" rx="7"/>
+<text class="strong" x="30" y="306">02   Canon EOS R</text>
+<text class="muted" x="30" y="325">Корпус, автофокус</text>
+<rect class="field" x="18" y="355" width="176" height="34" rx="7"/>
+<text class="button-text" x="30" y="377">+ Добавить позицию</text>
+<rect class="primary" x="342" y="355" width="188" height="34" rx="7"/>
+<text class="light" x="354" y="377">Отправить заявку</text>
+</g>
+<g transform="translate(596 108)">
+<rect class="panel" x="0" y="0" width="548" height="406" rx="12"/>
+<rect class="tag" x="16" y="14" width="34" height="26" rx="5"/>
+<text class="label" x="24" y="32">02</text>
+<text class="panel-title" x="62" y="33">Статус заявки</text>
+<text class="muted" x="18" y="62">Заявка req_1042 · две позиции</text>
+<path d="M 18 76 H 530" class="rule"/>
+<rect class="field" x="18" y="92" width="512" height="100" rx="7"/>
+<text class="label" x="32" y="116">После отправки</text>
+<text class="panel-title" x="32" y="143">Поиск специалиста</text>
+<text class="muted" x="32" y="168">До 9 ноября, 12:00 МСК. Оплаты пока нет.</text>
+<rect class="failure" x="18" y="208" width="512" height="181" rx="7"/>
+<text class="label" x="32" y="234">Если срок поиска вышел</text>
+<text class="panel-title" x="32" y="263">Специалист не найден</text>
+<text class="body" x="32" y="291">За 24 часа подходящего отклика не было.</text>
+<text class="muted" x="32" y="313">Оплата недоступна.</text>
+<rect class="field" x="32" y="338" width="164" height="34" rx="7"/>
+<text class="button-text" x="44" y="360">Закрыть заявку</text>
+<rect class="primary" x="208" y="338" width="220" height="34" rx="7"/>
+<text class="light" x="220" y="360">Создать новую заявку</text>
+</g>
+<g transform="translate(24 538)">
+<rect class="panel" x="0" y="0" width="548" height="406" rx="12"/>
+<rect class="tag" x="16" y="14" width="34" height="26" rx="5"/>
+<text class="label" x="24" y="32">03</text>
+<text class="panel-title" x="62" y="33">Согласование и оплата</text>
+<text class="muted" x="18" y="62">Заявка req_1042 · найден специалист</text>
+<path d="M 18 76 H 530" class="rule"/>
+<rect class="field" x="18" y="92" width="512" height="88" rx="7"/>
+<text class="strong" x="30" y="116">Алексей · квалификация проверена</text>
+<text class="body" x="30" y="139">10 ноября, 14:00 МСК</text>
+<text class="muted" x="30" y="161">Москва, ул. Примерная, 10</text>
+<text class="label" x="18" y="207">Согласуемая диагностика</text>
+<rect class="field" x="18" y="216" width="512" height="52" rx="7"/>
+<text class="strong" x="30" y="236">01   Sony A7 III</text>
+<text class="muted" x="30" y="255">Корпус, матрица</text>
+<rect class="field" x="18" y="276" width="512" height="52" rx="7"/>
+<text class="strong" x="30" y="296">02   Canon EOS R</text>
+<text class="muted" x="30" y="315">Корпус, автофокус</text>
+<text class="strong" x="18" y="363">Итого  9 000 ₽</text>
+<text class="muted" x="18" y="384">За весь визит</text>
+<rect class="primary" x="304" y="355" width="226" height="34" rx="7"/>
+<text class="light" x="316" y="377">Подтвердить и оплатить</text>
+</g>
+<g transform="translate(596 538)">
+<rect class="panel" x="0" y="0" width="548" height="406" rx="12"/>
+<rect class="tag" x="16" y="14" width="34" height="26" rx="5"/>
+<text class="label" x="24" y="32">04</text>
+<text class="panel-title" x="62" y="33">Отчёты по партии</text>
+<text class="muted" x="18" y="62">Заявка req_1042 · оплачено</text>
+<path d="M 18 76 H 530" class="rule"/>
+<text class="strong" x="18" y="105">Опубликованы 2 из 2 отчётов</text>
+<rect class="field" x="18" y="122" width="512" height="77" rx="7"/>
+<text class="strong" x="30" y="149">01   Sony A7 III</text>
+<text class="muted" x="30" y="172">Опубликован · версия 1</text>
+<rect class="field" x="357" y="143" width="157" height="34" rx="7"/>
+<text class="button-text" x="369" y="165">Открыть отчёт</text>
+<rect class="field" x="18" y="212" width="512" height="77" rx="7"/>
+<text class="strong" x="30" y="239">02   Canon EOS R</text>
+<text class="muted" x="30" y="262">Опубликован · версия 1</text>
+<rect class="field" x="357" y="233" width="157" height="34" rx="7"/>
+<text class="button-text" x="369" y="255">Открыть отчёт</text>
+<text class="muted" x="18" y="324">В каждом отчёте — результаты и ограничения осмотра.</text>
+<rect class="primary" x="284" y="355" width="246" height="34" rx="7"/>
+<text class="light" x="296" y="377">Подтвердить получение</text>
+</g>
+</svg>
