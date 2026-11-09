@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="602" viewBox="0 0 1450 602" role="img">
+  <title>C4 · Уровень 1. Контекст системы</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#52667C" />
+    </marker>
+  </defs>
+  <rect width="1450" height="602" fill="#FFFFFF" />
+  <text x="32" y="28" fill="#295A86" font-family="Arial, sans-serif" font-size="15" font-weight="700">C4 · Уровень 1</text>
+  <text x="32" y="60" fill="#1C3246" font-family="Arial, sans-serif" font-size="27" font-weight="700">Контекст системы</text>
+  <rect x="36" y="118" width="244" height="84" rx="9" fill="#153B5D" stroke="#153B5D" />
+  <text x="49" y="144" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="700">Частный покупатель</text>
+  <text x="49" y="166" fill="#F1F6FB" font-family="Arial, sans-serif" font-size="14" font-weight="400">Разбор объявления и выезд</text>
+  <rect x="36" y="242" width="244" height="84" rx="9" fill="#153B5D" stroke="#153B5D" />
+  <text x="49" y="268" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="700">Представитель бизнеса</text>
+  <text x="49" y="290" fill="#F1F6FB" font-family="Arial, sans-serif" font-size="14" font-weight="400">Магазин или ломбард</text>
+  <rect x="36" y="366" width="244" height="84" rx="9" fill="#153B5D" stroke="#153B5D" />
+  <text x="49" y="392" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="700">Специалист</text>
+  <text x="49" y="414" fill="#F1F6FB" font-family="Arial, sans-serif" font-size="14" font-weight="400">Проверка фототехники</text>
+  <rect x="36" y="490" width="244" height="84" rx="9" fill="#153B5D" stroke="#153B5D" />
+  <text x="49" y="516" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="700">Оператор</text>
+  <text x="49" y="538" fill="#F1F6FB" font-family="Arial, sans-serif" font-size="14" font-weight="400">Квалификация и споры</text>
+  <rect x="527" y="271" width="338" height="142" rx="9" fill="#E8F1FA" stroke="#759DC3" />
+  <text x="540" y="297" fill="#1C3246" font-family="Arial, sans-serif" font-size="17" font-weight="700">Проверка фототехники</text>
+  <text x="540" y="319" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Подбор специалиста, оформление</text>
+  <text x="540" y="336" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">проверок и отчёты по диагностике</text>
+  <rect x="1168" y="139" width="244" height="95" rx="9" fill="#F0F0F0" stroke="#A5A7AB" />
+  <text x="1181" y="165" fill="#1C3246" font-family="Arial, sans-serif" font-size="17" font-weight="700">Почтовый сервис</text>
+  <text x="1181" y="187" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Доставляет коды входа</text>
+  <rect x="1168" y="351" width="244" height="120" rx="9" fill="#F0F0F0" stroke="#A5A7AB" />
+  <text x="1181" y="377" fill="#1C3246" font-family="Arial, sans-serif" font-size="17" font-weight="700">ЮKassa</text>
+  <text x="1181" y="399" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Принимает оплату,</text>
+  <text x="1181" y="416" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">проводит возвраты и выплаты</text>
+  <polyline points="280,160 348,160 348,292 527,292" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="280,284 310,284 310,321 527,321" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="280,408 333,408 333,360 527,360" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="280,532 372,532 372,389 527,389" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="865,294 934,294 934,186 1168,186" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="865,335 982,335 982,373 1168,373" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="1168,442 920,442 920,386 865,386" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <rect x="372.5" y="277.0" width="123.0" height="30" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="434" y="289.0" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Заказывает разбор</text>
+  <text x="434" y="304.0" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">или выезд</text>
+  <rect x="372.0" y="313.5" width="100.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="422" y="325.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Пакет и отчёты</text>
+  <rect x="363.5" y="352.5" width="115.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="421" y="364.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Отклики и отчёты</text>
+  <rect x="390.5" y="381.5" width="117.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="449" y="393.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Проверка и споры</text>
+  <rect x="988.5" y="178.5" width="113.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="1045" y="190.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Запрашивает код</text>
+  <rect x="1006.5" y="358.0" width="125.0" height="30" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="1069" y="370.0" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Платежи, возвраты</text>
+  <text x="1069" y="385.0" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">и выплаты</text>
+  <rect x="986.5" y="434.5" width="113.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="1043" y="446.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Сообщает статус</text>
+</svg>

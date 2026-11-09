@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="795" viewBox="0 0 1450 795" role="img">
+  <title>C4 · Уровень 2. Контейнеры системы</title>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#52667C" />
+    </marker>
+  </defs>
+  <rect width="1450" height="795" fill="#FFFFFF" />
+  <text x="32" y="28" fill="#295A86" font-family="Arial, sans-serif" font-size="15" font-weight="700">C4 · Уровень 2</text>
+  <text x="32" y="60" fill="#1C3246" font-family="Arial, sans-serif" font-size="27" font-weight="700">Контейнеры системы</text>
+  <rect x="75" y="322" width="1040" height="450" rx="12" fill="#F5F9FE" stroke="#91AECD" stroke-dasharray="7 5" />
+  <text x="91" y="345" fill="#295A86" font-family="Arial, sans-serif" font-size="16" font-weight="700">Проверка фототехники · граница системы</text>
+  <rect x="30" y="151" width="220" height="88" rx="9" fill="#153B5D" stroke="#153B5D" />
+  <text x="43" y="177" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="700">Частный покупатель</text>
+  <text x="43" y="199" fill="#F1F6FB" font-family="Arial, sans-serif" font-size="14" font-weight="400">Разбор объявления и выезд</text>
+  <rect x="337" y="151" width="238" height="88" rx="9" fill="#153B5D" stroke="#153B5D" />
+  <text x="350" y="177" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="700">Представитель бизнеса</text>
+  <text x="350" y="199" fill="#F1F6FB" font-family="Arial, sans-serif" font-size="14" font-weight="400">Магазин или ломбард</text>
+  <rect x="640" y="151" width="220" height="88" rx="9" fill="#153B5D" stroke="#153B5D" />
+  <text x="653" y="177" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="700">Специалист</text>
+  <text x="653" y="199" fill="#F1F6FB" font-family="Arial, sans-serif" font-size="14" font-weight="400">Проверка фототехники</text>
+  <rect x="940" y="151" width="220" height="88" rx="9" fill="#153B5D" stroke="#153B5D" />
+  <text x="953" y="177" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="17" font-weight="700">Оператор</text>
+  <text x="953" y="199" fill="#F1F6FB" font-family="Arial, sans-serif" font-size="14" font-weight="400">Квалификация и споры</text>
+  <rect x="455" y="372" width="255" height="82" rx="9" fill="#E8F1FA" stroke="#759DC3" />
+  <text x="468" y="398" fill="#1C3246" font-family="Arial, sans-serif" font-size="17" font-weight="700">Nginx</text>
+  <text x="468" y="420" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Принимает HTTPS-запросы</text>
+  <text x="468" y="437" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">и уведомления ЮKassa</text>
+  <rect x="455" y="514" width="255" height="88" rx="9" fill="#E8F1FA" stroke="#759DC3" />
+  <text x="468" y="540" fill="#1C3246" font-family="Arial, sans-serif" font-size="17" font-weight="700">Веб-приложение</text>
+  <text x="468" y="562" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Python · Django · Templates</text>
+  <text x="468" y="579" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Gunicorn · страницы и JSON API</text>
+  <rect x="792" y="652" width="250" height="92" rx="9" fill="#E8F1FA" stroke="#759DC3" />
+  <text x="805" y="678" fill="#1C3246" font-family="Arial, sans-serif" font-size="17" font-weight="700">Фоновые задачи</text>
+  <text x="805" y="700" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Команда Django по расписанию</text>
+  <text x="805" y="717" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Поиск, выплаты и возвраты</text>
+  <rect x="104" y="652" width="245" height="92" rx="9" fill="#E8F1FA" stroke="#759DC3" />
+  <text x="117" y="678" fill="#1C3246" font-family="Arial, sans-serif" font-size="17" font-weight="700">PostgreSQL</text>
+  <text x="117" y="700" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Заявки, отчёты, платежи</text>
+  <text x="117" y="717" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">и фоновые задачи</text>
+  <rect x="1170" y="358" width="245" height="117" rx="9" fill="#F0F0F0" stroke="#A5A7AB" />
+  <text x="1183" y="384" fill="#1C3246" font-family="Arial, sans-serif" font-size="17" font-weight="700">ЮKassa</text>
+  <text x="1183" y="406" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">«Безопасная сделка»</text>
+  <text x="1183" y="423" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Оплата, возвраты и выплаты</text>
+  <rect x="1170" y="542" width="245" height="106" rx="9" fill="#F0F0F0" stroke="#A5A7AB" />
+  <text x="1183" y="568" fill="#1C3246" font-family="Arial, sans-serif" font-size="17" font-weight="700">Почтовый сервис</text>
+  <text x="1183" y="590" fill="#3B4E61" font-family="Arial, sans-serif" font-size="14" font-weight="400">Доставка одноразовых кодов</text>
+  <polyline points="140,239 140,300 489,300 489,372" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="456,239 456,268 551,268 551,372" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="750,239 750,268 614,268 614,372" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="1050,239 1050,300 676,300 676,372" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="582,454 582,514" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="510,602 510,625 226,625 226,652" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="792,704 349,704" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="710,575 1170,575" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="710,532 1137,532 1137,442 1170,442" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="140,151 140,87 1367,87 1367,358" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="456,151 456,115 1305,115 1305,358" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="1170,392 710,392" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <polyline points="1042,704 1430,704 1430,423 1415,423" fill="none" stroke="#52667C" stroke-width="1.25" marker-end="url(#arrow)" />
+  <rect x="235.0" y="292.5" width="158.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="314" y="304.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Разбор и выезд · HTTPS</text>
+  <rect x="450.0" y="253.0" width="100.0" height="30" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="500" y="265.0" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Пакет и отчёты</text>
+  <text x="500" y="280.0" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">HTTPS</text>
+  <rect x="628.5" y="253.0" width="115.0" height="30" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="686" y="265.0" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Отклики и отчёты</text>
+  <text x="686" y="280.0" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">HTTPS</text>
+  <rect x="792.0" y="292.5" width="204.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="894" y="304.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Квалификация и споры · HTTPS</text>
+  <rect x="497.5" y="476.5" width="169.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="582" y="488.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Запросы и вебхуки · HTTP</text>
+  <rect x="290.5" y="617.5" width="149.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="365" y="629.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Данные и задачи · SQL</text>
+  <rect x="480.5078125" y="696.5" width="174.984375" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="568" y="708.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Задачи и результаты · SQL</text>
+  <rect x="867.5" y="567.5" width="159.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="947" y="579.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Код входа · SMTP с TLS</text>
+  <rect x="804.0" y="524.5" width="242.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="925" y="536.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Платёж и сверка статуса · HTTPS API</text>
+  <rect x="843.0" y="79.5" width="248.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="967" y="91.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Оплачивает разбор или выезд · HTTPS</text>
+  <rect x="881.5" y="107.5" width="173.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="968" y="119.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Оплачивает пакет · HTTPS</text>
+  <rect x="827.0" y="384.5" width="208.0" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="931" y="396.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Статус оплаты · HTTPS webhook</text>
+  <rect x="1111.0078125" y="696.5" width="245.984375" height="15" rx="0" fill="#FFFFFF" stroke="none" />
+  <text x="1234" y="708.5" text-anchor="middle" fill="#253B50" font-family="Arial, sans-serif" font-size="13">Выплата, возврат, сверка · HTTPS API</text>
+</svg>
